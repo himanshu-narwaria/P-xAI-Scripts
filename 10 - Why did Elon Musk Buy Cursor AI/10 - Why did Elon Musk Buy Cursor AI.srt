@@ -1,0 +1,179 @@
+1
+00:00:00,000 --> 00:00:02,260
+भाई, Cursor AI हमेशा के लिए बदलने वाला है।
+
+2
+00:00:02,300 --> 00:00:05,160
+Anthropic ने जिस company को धोखा दिया था, उसको Elon Musk ने खरीद लिया।
+
+3
+00:00:05,200 --> 00:00:09,660
+जिसको नहीं पता, Cursor वो company है जिसको Anthropic ने झूठ बोला था कि Claude Code सिर्फ एक research project है।
+
+4
+00:00:09,700 --> 00:00:13,360
+Cursor वो company है जो किसी time पे Anthropic को 50% revenue लाके देती थी।
+
+5
+00:00:13,400 --> 00:00:16,660
+अब पूरी बात समझाता हूँ और Cursor और SpaceX की deal का असली मतलब समझो।
+
+6
+00:00:16,700 --> 00:00:20,060
+अब 4 MIT students ने 2022 में Cursor को एक side project की तरह start किया।
+
+7
+00:00:20,100 --> 00:00:23,360
+मुझे अभी तक याद है Cursor सिर्फ एक code editor हुआ करता था शुरुआत में।
+
+8
+00:00:23,400 --> 00:00:28,960
+अब initial phase में जब Cursor Anthropic का competitor नहीं था, तब Cursor में Anthropic का Sonnet main model हुआ करता था।
+
+9
+00:00:29,000 --> 00:00:32,260
+और उस time पे Anthropic का 50% revenue Cursor लाके देता था।
+
+10
+00:00:32,300 --> 00:00:35,060
+Cursor को एक अच्छा model चाहिए था और Anthropic को revenue।
+
+11
+00:00:35,100 --> 00:00:37,460
+अब Anthropic चुपके से अपना Claude Code develop कर रहा था।
+
+12
+00:00:37,500 --> 00:00:41,760
+अब जब Cursor को इस बारे में पता चला, तो Anthropic ने झूठ बोला कि "Don't worry, Claude Code सिर्फ एक research project है"।
+
+13
+00:00:41,800 --> 00:00:45,260
+अब Anthropic ने Claude Code launch किया जो कि सीधा Cursor का competitor था।
+
+14
+00:00:45,300 --> 00:00:52,060
+अब Cursor के founder Michael Truell ने एक emergency meeting बुलाई जिसमें उन्होंने decide किया कि अब हम Anthropic के model पे dependent नहीं रहेंगे, हमें अपना model बनाना पड़ेगा।
+
+15
+00:00:52,100 --> 00:00:55,160
+और वहाँ से शुरू होती है Composer की कहानी जो Cursor का अपना model है।
+
+16
+00:00:55,200 --> 00:00:57,160
+और क्या कमाल का model बनाया है Composer 2।
+
+17
+00:00:57,200 --> 00:00:59,960
+अब Cursor के पास सब कुछ था, 10 लाख से ज्यादा paying customers।
+
+18
+00:01:00,000 --> 00:01:02,060
+19,000 करोड़ तो ये साल का बना रहे थे।
+
+19
+00:01:02,100 --> 00:01:04,160
+पर Cursor के पास एक चीज नहीं थी, compute।
+
+20
+00:01:04,200 --> 00:01:05,760
+और AI में compute के बिना कुछ नहीं होता।
+
+21
+00:01:05,800 --> 00:01:07,160
+अब होती है Elon Musk की entry।
+
+22
+00:01:07,200 --> 00:01:10,260
+अब चाहे कोई कुछ भी बोले, सबको पता है कि Grok frontier models की race में पीछे है।
+
+23
+00:01:10,300 --> 00:01:12,460
+और Elon Musk already AI models की race में पीछे था।
+
+24
+00:01:12,500 --> 00:01:16,160
+अब Elon Musk के पास भी सब कुछ है, rockets हैं, satellites हैं, AI data centers हैं।
+
+25
+00:01:16,200 --> 00:01:17,160
+तो Musk ने क्या किया?
+
+26
+00:01:17,200 --> 00:01:19,860
+12 June को SpaceX का IPO था, history का सबसे बड़ा IPO।
+
+27
+00:01:19,900 --> 00:01:22,560
+Almost 8 लाख करोड़ से ज्यादा raise किया SpaceX ने।
+
+28
+00:01:22,600 --> 00:01:26,160
+और 4 दिन बाद SpaceX ने Cursor को acquire कर लिया almost साढ़े 5 लाख करोड़ में।
+
+29
+00:01:26,200 --> 00:01:31,460
+और ये पूरी all-stocks deal थी, मतलब Elon Musk ने SpaceX के shares का ही use किया Cursor को acquire करने के लिए।
+
+30
+00:01:31,500 --> 00:01:32,560
+अब सुनो interesting part।
+
+31
+00:01:32,600 --> 00:01:36,860
+Cursor की पूरी साढ़े 5 लाख करोड़ की कीमत के बराबर तो इनका stock कुछ घंटों में ही appreciate कर गया।
+
+32
+00:01:36,900 --> 00:01:40,060
+मतलब Musk ने practically Cursor को खरीदने के लिए अपनी जेब से कुछ नहीं दिया।
+
+33
+00:01:40,100 --> 00:01:42,660
+ये history का one of the largest software acquisition था।
+
+34
+00:01:42,700 --> 00:01:47,660
+सोचने वाली बात ये है कि Elon Musk ने SpaceX के competitor Anthropic को data center rent पे दिया हुआ है।
+
+35
+00:01:47,700 --> 00:01:52,460
+अभी तक Elon Musk data center landlord था जो Anthropic और Google जैसी companies को compute rent पे देता था।
+
+36
+00:01:52,500 --> 00:01:56,460
+But अब जब Musk ने Cursor को खरीद लिया, तो यही Anthropic अब Musk का competitor बन गया।
+
+37
+00:01:56,500 --> 00:01:59,660
+अब Elon Musk और Anthropic की deal में 90 दिन का termination clause है।
+
+38
+00:01:59,700 --> 00:02:03,660
+मतलब Elon Musk चाहे तो Anthropic को 90 दिन का notice period देके compute वापस ले सकता है।
+
+39
+00:02:03,700 --> 00:02:08,960
+तो final picture ये है कि SpaceX के पास data centers हैं और Cursor के पास वो layer जहाँ 10 लाख engineers रोज software लिखते हैं।
+
+40
+00:02:09,000 --> 00:02:12,660
+और Cursor का real-world coding data Grok की training pipeline में सीधा feed होगा।
+
+41
+00:02:12,700 --> 00:02:15,360
+और ये मैं नहीं बोल रहा, SpaceX की S-1 filing में साफ-साफ लिखा हुआ है।
+
+42
+00:02:15,400 --> 00:02:19,560
+मतलब SpaceX ने IPO लाने से पहले साफ-साफ mention कर दिया था कि वो Cursor को कैसे use करेंगे।
+
+43
+00:02:19,600 --> 00:02:21,860
+But इतना तुम समझ लो कि Cursor अभी बहुत powerful होने वाला है।
+
+44
+00:02:21,900 --> 00:02:25,660
+तो यार, मैं ऐसी ही videos बनाता रहता हूँ जो इस tech और AI की chaos में तुम्हारी बहुत ज्यादा help कर सकती हैं।
+
+45
+00:02:25,700 --> 00:02:27,000
+तो भाई, follow नहीं किया तो follow कर लेना।

@@ -1,0 +1,6 @@
+# 05 - What Trump and 17 CEOs want from CHINA — Review Sheet
+
+- **Source:** https://www.youtube.com/shorts/6YurHfdT3EI
+- **Status:** AUDIO-VERIFIED (0 open flags)
+
+No open flags remain. Every sentence, proper noun, number, and pause was verified directly against the full audio track, on-screen OCR frames, and dual-engine `faster-whisper large-v3` output.

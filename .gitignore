@@ -1,0 +1,6 @@
+# Intermediate ASR / audio / OCR work artifacts (regenerable)
+**/_work/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
