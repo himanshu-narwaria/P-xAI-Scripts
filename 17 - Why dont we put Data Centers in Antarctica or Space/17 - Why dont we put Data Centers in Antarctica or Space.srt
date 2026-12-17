@@ -1,0 +1,187 @@
+1
+00:00:00,000 --> 00:00:04,860
+भाई, data centers को Antarctica में रख दो ना, या space में रख दो, क्यों इतना पानी waste कर रहे हो इनकी cooling में?
+
+2
+00:00:04,900 --> 00:00:07,060
+Free की cooling भी मिलेगी और पानी भी नहीं चाहिए होगा।
+
+3
+00:00:07,100 --> 00:00:08,760
+और space में तो free solar power भी मिलेगी।
+
+4
+00:00:08,800 --> 00:00:12,160
+अगर तुम्हें भी ऐसा लगता है, तो ये video पूरी देखना, पहले Antarctica की बात करेंगे फिर space की।
+
+5
+00:00:12,200 --> 00:00:17,260
+पहली बात, इन servers को 18 degree Celsius का temperature चाहिए और Antarctica का average temperature minus 45 degrees है।
+
+6
+00:00:17,300 --> 00:00:19,560
+मतलब servers cool तो क्या, इनको heat करना पड़ जाएगा।
+
+7
+00:00:19,600 --> 00:00:24,060
+और cold air में moisture की problem आती है, equipments freeze हो जाते हैं और thermal management और complex हो जाता है।
+
+8
+00:00:24,100 --> 00:00:26,060
+दूसरी बात, Antarctica में internet ही नहीं है।
+
+9
+00:00:26,100 --> 00:00:30,060
+Antarctica दुनिया का अकेला continent है जहाँ तक sea के अंदर से fiber optic cables नहीं जातीं।
+
+10
+00:00:30,100 --> 00:00:34,360
+Solar लगाने का भी कोई फायदा नहीं है क्योंकि धूप नहीं है वहाँ, penguins slide की तरह use करेंगी solar panels को।
+
+11
+00:00:34,400 --> 00:00:37,260
+अब तुममें से कोई ना कोई जरूर सोचेगा कि यार Starlink क्यों नहीं लगा रहे?
+
+12
+00:00:37,300 --> 00:00:38,760
+तो देखो, Starlink के multiple reasons हैं।
+
+13
+00:00:38,800 --> 00:00:42,260
+North और South Pole में बहुत कम Starlink satellites हैं as compared to rest of the world।
+
+14
+00:00:42,300 --> 00:00:46,660
+Antarctica में कोई ground station नहीं है और जिस तरह से Starlink अभी काम करता है वहाँ, वो बहुत ही expensive है।
+
+15
+00:00:46,700 --> 00:00:51,260
+और सबसे बड़ी बात, Antarctica Treaty 58 nations ने sign किया है और commercial activities banned हैं वहाँ।
+
+16
+00:00:51,300 --> 00:00:53,760
+चलो Antarctica fail है, पर space में रख दो ना data centers को।
+
+17
+00:00:53,800 --> 00:00:56,560
+Minus 270 degree temperature है और unlimited solar power मिलेगी।
+
+18
+00:00:56,600 --> 00:00:59,960
+अब space वाला topic थोड़ा सा debatable है, तो ध्यान से सुनना, दोनों side दिखाऊंगा।
+
+19
+00:01:00,000 --> 00:01:05,360
+At this point, I think सभी को पता है कि Elon Musk ने SpaceX का पूरा जोर लगा दिया satellites को Low Earth Orbit में भेजने के लिए।
+
+20
+00:01:05,400 --> 00:01:09,460
+Jeff Bezos तक बोल रहा है कि 10-20 साल में gigawatt scale के data centers orbit में होंगे।
+
+21
+00:01:09,500 --> 00:01:13,860
+Starcloud ने Nvidia का H100 already space में भेज दिया और उस पे Google Gemini चला के दिखाया।
+
+22
+00:01:13,900 --> 00:01:17,160
+तो इतना तो समझ लो कि लोग serious तो हैं data centers को space में भेजने के लिए।
+
+23
+00:01:17,200 --> 00:01:20,060
+पर ये सब इतना अच्छा-अच्छा नहीं है, coin की दूसरी side दिखाता हूँ तुम्हें।
+
+24
+00:01:20,100 --> 00:01:23,160
+देखो, space minus 270 degrees तो है, but space में vacuum भी है।
+
+25
+00:01:23,200 --> 00:01:25,060
+अब तुम ये सोचो Earth में cooling कैसे होती है?
+
+26
+00:01:25,100 --> 00:01:28,160
+Fan चलाओ air heat ले जाएगी, या water pump करो water heat ले जाएगा।
+
+27
+00:01:28,200 --> 00:01:30,760
+अब space में ना water है, ना air है heat move कराने के लिए।
+
+28
+00:01:30,800 --> 00:01:34,560
+Heat सिर्फ एक तरीके से निकल सकती है radiation से, infrared radiation के form में।
+
+29
+00:01:34,600 --> 00:01:38,660
+और ये process IEEE Spectrum के according Earth की water cooling से 1,000 गुना slow है।
+
+30
+00:01:38,700 --> 00:01:40,660
+एक-एक kilometer के तो radiator लगेंगे।
+
+31
+00:01:40,700 --> 00:01:41,960
+और यहाँ problem खत्म नहीं होती।
+
+32
+00:01:42,000 --> 00:01:44,660
+Satellite हर 90 minutes में Sun से shade की तरफ आता है।
+
+33
+00:01:44,700 --> 00:01:48,360
+और बार-बार thermal expansion और contraction की वजह से equipments की reliability खत्म होती है।
+
+34
+00:01:48,400 --> 00:01:50,960
+और cosmic rays की वजह से तो circuits तक fry हो जाते हैं।
+
+35
+00:01:51,000 --> 00:01:56,760
+अब इस बात को समझो कि SpaceX के 2 trillion dollars के valuation में Elon Musk ने investors को future के बहुत बड़े-बड़े सपने दिखाए हैं।
+
+36
+00:01:56,800 --> 00:02:04,160
+SoftBank का founder Masayoshi बोल रहा है Elon Musk को कि धरती पे बना ले data centers, इतने बड़े-बड़े सपने मत दिखा, अगले 4-5 साल की सोच क्योंकि वो ज्यादा important है।
+
+37
+00:02:04,200 --> 00:02:06,660
+Sam Altman तक space वाले idea को reject करता है।
+
+38
+00:02:06,700 --> 00:02:14,460
+अच्छा, hardware को space में launch करने की current cost 7,000 dollar per kg है और इस cost को 200 dollar per kg तक लाना पड़ेगा वो भी normal data center से compete करने के लिए।
+
+39
+00:02:14,500 --> 00:02:17,860
+अभी तो मैंने इन data centers की maintenance के बारे में बात नहीं करी, वरना video लंबी हो जाएगी।
+
+40
+00:02:17,900 --> 00:02:23,260
+अब अगर तुम्हें लगता है कि space में data centers के खिलाफ कोई protests नहीं हो रहे, तो भाई तुम गलत हो क्योंकि कुछ scientists इसके खिलाफ हैं।
+
+41
+00:02:23,300 --> 00:02:29,060
+ESO ने तो साफ-साफ मना कर दिया कि 1 लाख से ज्यादा satellites orbit में मत डालना वरना astronomical research में बहुत बड़ा effect पड़ेगा।
+
+42
+00:02:29,100 --> 00:02:31,660
+और Elon Musk 10 लाख satellites launch करने की बात कर रहा है।
+
+43
+00:02:31,700 --> 00:02:36,460
+तो high hardware cost, operational latency और इनकी maintenance को देखके मुझे नहीं लगता कि ये बहुत जल्दी होने वाला है।
+
+44
+00:02:36,500 --> 00:02:39,260
+But ये कह देना कि ये completely possible ही नहीं है, ये भी गलत होगा।
+
+45
+00:02:39,300 --> 00:02:41,560
+But मुझे comments में तुम ये बताओ कि तुम्हें क्या लगता है।
+
+46
+00:02:41,600 --> 00:02:45,060
+तो यार, मैं ऐसी videos बनाता रहता हूँ जो इस tech और AI की chaos में तुम्हारी बहुत ज्यादा help कर सकती हैं।
+
+47
+00:02:45,100 --> 00:02:46,000
+तो भाई, follow नहीं किया तो follow कर लेना।

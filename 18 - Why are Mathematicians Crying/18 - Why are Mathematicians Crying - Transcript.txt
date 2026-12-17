@@ -1,0 +1,11 @@
+"Tuesday night मैं इतने जोर से रोया कि मेरी बेटी उठ गयी", ये exact words थे इस mathematician के जो mathematics में Fields medalist हैं, जब इन्होंने सुना कि OpenAI ने 372 long-standing math problems solve कर दीं। AI ने जो software के साथ किया, अब वो maths और physics के साथ कर रहा है। And please मेरी बात सुनना, अगर तुम किसी subject को deeply पढ़ने का सोच रहे हो या पढ़ रहे हो, ये time बहुत important है।
+
+The biggest question right now is अगर AI research-level maths और दूसरे subjects में breakthrough कर रहा है, तो मैं क्यों अपनी life waste करूँ किसी subject को deeply समझने में? But अगर मैं तुम्हें कहूँ कि तुम question ही गलत पूछ रहे हो तो? I think this is the best time to get into a field जिसमें तुम्हारी genuine curiosity है। एक example से समझाता हूँ।
+
+Computers जब दो बड़े numbers को multiply करते हैं ना, तो उन्हें extremely efficient algorithms चाहिए होते हैं। और mathematicians decades से इस algorithm को faster बनाने की कोशिश कर रहे हैं। In fact, 2021 में researchers ने एक ऐसा algorithm develop किया जो multiplication को n log n time में कर सकता था। फिर OpenAI आता है और कहता है कि जिस limit को तुम limit समझ रहे थे, वो limit थी ही नहीं, इसमें थोड़ी और improvement की जा सकती है।
+
+But the interesting part is, जो solution AI ने दिया था, उस solution को लेके human researchers ने AI की help से उसको और improve कर दिया। And this is exactly my point कि AI ने एक ऐसा door खोला जिस door के बारे में human पहले सोच ही नहीं पा रहा था। एक बार human उस door में घुस गया, तो अब उसको और possibilities दिखने लग गयीं। I hope तुम समझ रहे हो मैं क्या बोलना चाहता हूँ।
+
+ये change इतना uncomfortable है कि हम समझ ही नहीं पा रहे कि हम छोटा सोच रहे हैं। But maybe जो मैं बोल रहा हूँ वो आज तुम्हें समझ नहीं आएगा, but इसको मैंने और deeply समझाने की कोशिश करी है इस long video में कि ये सब exactly जा कहाँ रहा है।
+
+But एक बात clear कर देता हूँ कि the traditional way of studying, researching और career is drastically changing। और ये तुम्हारे और मेरे love या hate करने से बदल नहीं जाएगा। But I personally think कि this is the best time to learn about something जिसके लिए तुम हमेशा से curious थे। Video का link तुम्हें मेरे bio में मिल जाएगा।

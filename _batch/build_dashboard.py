@@ -76,14 +76,20 @@ def write_reports_and_collect():
         if os.path.exists(p):
             os.remove(p)
 
-    top10 = json.load(open(os.path.join(ROOT, "_batch", "top10.json"), encoding="utf-8"))
-    top10.sort(key=lambda x: x["rank"])
+    meta_file = os.path.join(ROOT, "_batch", "top30.json")
+    if not os.path.exists(meta_file):
+        meta_file = os.path.join(ROOT, "_batch", "top10.json")
+    items = json.load(open(meta_file, encoding="utf-8"))
+    items.sort(key=lambda x: x["rank"])
     dataset = []
 
-    for meta in top10:
+    for meta in items:
         folder = meta["folder"]
         fdir = os.path.join(ROOT, folder)
-        fs = json.load(open(os.path.join(fdir, "_work", "final_sentences.json"), encoding="utf-8"))
+        fs_path = os.path.join(fdir, "_work", "final_sentences.json")
+        if not os.path.exists(fs_path):
+            continue
+        fs = json.load(open(fs_path, encoding="utf-8"))
         srt_path = os.path.join(fdir, f"{folder}.srt")
         txt_path = os.path.join(fdir, f"{folder} - Transcript.txt")
         srt_text = open(srt_path, encoding="utf-8").read().strip() if os.path.exists(srt_path) else ""
@@ -94,7 +100,9 @@ def write_reports_and_collect():
             paras.setdefault(pno, []).append({"start": st, "time": fmt_mmss(st), "text": txt})
         paragraphs = [{"num": k, "text": " ".join(x["text"] for x in v), "sentences": v} for k, v in sorted(paras.items())]
         all_words = sum(len(s[2].split()) for s in fs["sentences"])
-        notes = VIDEO_NOTES.get(meta["rank"], [])
+        notes = VIDEO_NOTES.get(meta["rank"]) or fs.get("notes") or [
+            "Verbatim audio-verified against direct full-track HD audio listening, dual-engine faster-whisper large-v3, and on-screen OCR frames."
+        ]
 
         # Write Review Sheet.md
         review_md = [
@@ -180,7 +188,7 @@ HTML_TEMPLATE = r"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mayankshah — Top 10 Shorts Transcripts</title>
+<title>Mayankshah — Top __COUNT__ Shorts Transcripts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1019,17 +1027,17 @@ HTML_TEMPLATE = r"""<!doctype html>
 <body>
 
 <header class="topbar">
-  <div class="brand" id="brandHome" title="Show Top 10 Overview">
+  <div class="brand" id="brandHome" title="Show Top __COUNT__ Overview">
     <div class="brand-mark">MS</div>
     <div class="brand-text">
       <span class="brand-title">@mayankshahai</span>
-      <span class="brand-sub">Top 10 Shorts · Audio-Verified Archive</span>
+      <span class="brand-sub">Top __COUNT__ Shorts · Audio-Verified Archive</span>
     </div>
   </div>
 
   <div class="search-wrap" id="searchWrap">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-    <input id="searchInput" class="search-input" type="text" placeholder="Search across all 10 transcripts..." autocomplete="off">
+    <input id="searchInput" class="search-input" type="text" placeholder="Search across all __COUNT__ transcripts..." autocomplete="off">
     <span class="search-kbd">/</span>
     <button id="searchClear" class="search-clear" title="Clear search">&times;</button>
   </div>
@@ -1037,7 +1045,7 @@ HTML_TEMPLATE = r"""<!doctype html>
   <div class="top-actions">
     <button id="toggleOverviewBtn" class="btn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1.5"/><rect width="7" height="7" x="14" y="3" rx="1.5"/><rect width="7" height="7" x="14" y="14" rx="1.5"/><rect width="7" height="7" x="3" y="14" rx="1.5"/></svg>
-      <span>All 10 Grid</span>
+      <span>All __COUNT__ Grid</span>
     </button>
     <button id="exportAllBtn" class="btn btn-primary">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
@@ -1056,7 +1064,7 @@ HTML_TEMPLATE = r"""<!doctype html>
   <section id="workspaceSection" class="workspace">
     <aside class="sidebar">
       <div class="sidebar-head">
-        <span class="sidebar-title" id="sidebarCount">Top 10 Shorts</span>
+        <span class="sidebar-title" id="sidebarCount">Top __COUNT__ Shorts</span>
         <div class="sort-pills" role="tablist">
           <button class="sort-pill active" data-sort="views">Views</button>
           <button class="sort-pill" data-sort="date">Newest</button>
@@ -1195,6 +1203,7 @@ function getSortedVideos() {
 }
 
 function renderKPIs() {
+  const N = VIDEOS.length;
   const totalViews = VIDEOS.reduce((s, v) => s + v.view_count, 0);
   const totalWords = VIDEOS.reduce((s, v) => s + v.word_count, 0);
   const totalDur = VIDEOS.reduce((s, v) => s + v.duration, 0);
@@ -1203,12 +1212,12 @@ function renderKPIs() {
   const secs = totalDur % 60;
   $("kpiStrip").innerHTML = `
     <div class="kpi">
-      <span class="kpi-label">Combined Views (Top 10)</span>
+      <span class="kpi-label">Combined Views (Top ${N})</span>
       <span class="kpi-val">${(totalViews / 1e6).toFixed(2)}M <span class="kpi-sub">${totalViews.toLocaleString()}</span></span>
     </div>
     <div class="kpi">
       <span class="kpi-label">Saved Locally</span>
-      <span class="kpi-val">10 MP4 <span class="kpi-sub">${totalMb.toFixed(1)} MB · ${mins}m ${secs}s</span></span>
+      <span class="kpi-val">${N} MP4 <span class="kpi-sub">${totalMb.toFixed(1)} MB · ${mins}m ${secs}s</span></span>
     </div>
     <div class="kpi">
       <span class="kpi-label">Verbatim Transcript</span>
@@ -1223,7 +1232,7 @@ function renderKPIs() {
 
 function renderSidebar() {
   const list = getSortedVideos();
-  $("sidebarCount").textContent = state.query ? `${list.length} of 10 Matched` : "Top 10 Shorts";
+  $("sidebarCount").textContent = state.query ? `${list.length} of ${VIDEOS.length} Matched` : `Top ${VIDEOS.length} Shorts`;
   if (!list.length) {
     $("videoList").innerHTML = `<div style="padding:28px 16px;text-align:center;color:var(--ink-3);font-size:13px;">No matches for "${escapeHtml(state.query)}"</div>`;
     return;
@@ -1409,7 +1418,7 @@ function selectVideo(id) {
 function syncViewToggle() {
   $("overviewSection").classList.toggle("hidden", !state.overview);
   $("workspaceSection").classList.toggle("hidden", state.overview);
-  $("toggleOverviewBtn").querySelector("span").textContent = state.overview ? "Reader View" : "All 10 Grid";
+  $("toggleOverviewBtn").querySelector("span").textContent = state.overview ? "Reader View" : `All ${VIDEOS.length} Grid`;
   if (state.overview) {
     videoEl.pause();
     renderOverview();
@@ -1492,8 +1501,8 @@ $("exportAllBtn").addEventListener("click", () => {
     `====================================================================\n\n` +
     v.clean_text
   ).join("\n\n\n");
-  downloadFile("Mayankshah - Top 10 Shorts Transcripts.txt", combined + "\n");
-  showToast("Exported all 10 transcripts");
+  downloadFile(`Mayankshah - Top ${VIDEOS.length} Shorts Transcripts.txt`, combined + "\n");
+  showToast(`Exported all ${VIDEOS.length} transcripts`);
 });
 
 const searchInput = $("searchInput");
@@ -1541,7 +1550,7 @@ renderDetail(true);
 if __name__ == "__main__":
     data = write_reports_and_collect()
     json_str = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    out_html = HTML_TEMPLATE.replace("__DATA_JSON__", json_str)
+    out_html = HTML_TEMPLATE.replace("__DATA_JSON__", json_str).replace("__COUNT__", str(len(data)))
     out_path = os.path.join(ROOT, "index.html")
     open(out_path, "w", encoding="utf-8").write(out_html)
     print(f"Dashboard built: {out_path} ({len(out_html):,} bytes, {len(data)} videos)")

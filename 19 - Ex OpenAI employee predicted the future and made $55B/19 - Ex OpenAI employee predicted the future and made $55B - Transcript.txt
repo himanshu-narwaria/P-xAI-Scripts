@@ -1,0 +1,11 @@
+इस 24 साल के OpenAI के employee को पता था कि electricity की shortage होने वाली है और Infosys जैसी company गिरने वाली है। और इसी पे bet करके इसने 1,900 करोड़ को 46,000 करोड़ रुपये बना दिया। End में इसकी investments की पूरी list दूँगा, तो पूरी video देखना। अब Leopold जो as a safety researcher काम करता था OpenAI में, करता था मैं इसलिए बोल रहा हूँ क्योंकि 2024 में उसको OpenAI ने fire कर दिया। OpenAI का कहना था कि इसने हमारी confidential information leak करी, जबकि इसका कहना था कि मैंने OpenAI की bad security पे आवाज उठाई इसलिए मुझे fire किया।
+
+अब fire होने के बाद इस बंदे ने 165 page की thesis लिखी, thesis की headline थी "Situational Awareness"। उसको पता था कि GPT-4 को सिर्फ train करने में 25,000 GPUs लगे थे जो कि continuously 10 megawatts की बिजली खींच रहे थे। 10 megawatts भाई एक छोटा शहर आराम से चल जाता है इतने में। 2030 तक एक single training run 100 gigawatts की power मांगेगा, पूरी America की बिजली का 20% है और ये सिर्फ मैं training की बात कर रहा हूँ, inference अलग है।
+
+ये सब देखके Leopold ने एक बात समझ ली कि AI की race chips की नहीं होगी, electricity की होगी। और इसीलिए इसने अपना ही hedge fund launch किया, बड़े-बड़े founders से पैसा लिया और 1,900 करोड़ को 46,000 करोड़ बना दिया।
+
+अब ये सुनो इसने पैसा किन-किन companies में लगाया था। पहली है Bloom Energy जो power infra बनाती है data centers के लिए। दूसरी है Lumentum, अब ये company advanced laser और optical components बनाती है high-speed data centers के लिए। फिर आता है SanDisk क्योंकि इसको पता था कि memory एक बहुत ही बड़ा binding constraint होने वाला है for the next phase of AI। और यार इसने Infosys पे बहुत जल्दी ही short position ले ली थी क्योंकि इसको पता था कि जैसे ही AI की hype बनेगी तो Infosys पे बहुत negative impact पड़ेगा।
+
+एक 24 साल का लड़का जिसको उसकी company ने निकाल दिया, और जब सब AI companies में invest कर रहे थे इसने वो खरीदा जिसके बिना AI चल ही नहीं सकता।
+
+अब और जिन companies में इसने पैसा लगाया है मैंने उनकी list बनाई है और अपने Telegram पे डाला है, तो अगर तुमने join नहीं किया तो join कर लेना। तो यार, मैं ऐसी videos बनाता रहता हूँ जो कि इस AI के chaos में तुम्हारी बहुत ज्यादा help कर सकती हैं, तो भाई follow नहीं किया तो follow कर लेना।

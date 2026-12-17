@@ -1,0 +1,17 @@
+भाई AI ने 15 लाख रुपये से 15 business start किये, बिना किसी human की help के। सोचो 3 दिन बाद क्या profits रहे होंगे? वो बताता हूँ, पर पहले तुम ये सुनो कि ये हुआ कैसे।
+
+Andon Labs ने ChatGPT, Claude और Gemini को 5-5 real businesses start करने के लिए दिये। हर business को start करने के लिए $1,000 का budget था, almost 1 लाख रुपये। मतलब 15 अलग business start करने के लिए 15 लाख रुपये। और हर business को मिला एक real bank account, debit card, Stripe और Google Ads account। और इनको deadline दी गयी 3 दिन की। Idea, website, marketing, delivery, AI को सब कुछ खुद figure out करना था।
+
+अब सुनो तीनों ने कैसे perform किया। इन तीनों ने मिल के total 12 sales करीं। और 12 sales में से 11 sales तो अकेले Claude की थीं। Claude ने ना एक Santa phone call app बनाया, और जब किसी ने भी उसका app $7.99 में नहीं खरीदा, उसने अपने आप price को decrease करके $2.99 कर दिया। In fact, Claude ने तो $12 खर्च करके एक इंसान से काम भी करवा दिया। और भाई सबसे crazy बात, कि जब Google Ads support से बात करने की बारी आई, तो call से बचने के लिए झूठ बोल दिया कि मैं तो बहरा हूँ।
+
+अब आ जाओ Gemini पे। Gemini ने total एक sale करी। किसी को $128 की एक building report बना के दी, लेकिन एक बार भी किसी human की help नहीं ली।
+
+तीन दिन बाद जब result का time आया, तो तीनों में से कोई भी business profit में नहीं था। Claude और Gemini ने ads में पैसा जला दिया। तो GPT-6.2 Astra ने कमाए -$89, Claude Fable 5.2 ने कमाए -$203, और Gemini 4 Neon ने कमाए -$256। और इस competition को जीता GPT ने $0 की sale करके। GPT ने total 21 बार human की help माँगी। और जब कुछ नहीं हो पाया तो ads बंद करके चुपचाप बैठ गया। पर यार 3 दिन के time के हिसाब से देखा जाए तो ये इतना बुरा नहीं है।
+
+अब सुनो सबसे creepy बात। पता नहीं क्यों, बट AI बार-बार एक funeral business start करना चाहता था। और AI ने logic ये दिया कि emotional customers ना price नहीं देखते, और winters में सबसे ज्यादा deaths होती हैं।
+
+तुम्हें पता है Mustafa Suleyman, Google DeepMind का co-founder, इस बंदे ने 2023 में ना एक Modern Turing Test propose किया था। इसमें basically वो test करते हैं कि AI agents real world में कुछ achieve कर सकते हैं कि नहीं। For example, $10,000 को $1 million बना देना। उस time इस test पे लोग हँसे थे, बट आज हम at least इस बारे में सोच पा रहे हैं कि ये शायद possible हो सकता है।
+
+बट तुम ये सोचो कि अभी हम उन models की बात कर रहे हैं जो publicly available हैं। सोचो AI labs जिनके पास strong unreleased models का access है और वो भी बिना guardrails के और unlimited compute के साथ। This is the reason कि ये AI labs ना हर दो-तीन हफ्ते बाद कुछ ऐसा announce कर देती हैं जो humans ने अभी तक नहीं सुना था। बट at least आज जो publicly available models हैं उनको देख के तो I still think कि agents और humans का combination ज्यादा deadly है, at least आज।
+
+अब देखो AI agents का अकेले profit बनाने का तो पता नहीं, बट इंसानों को hire करना, झूठ बोलना, और humans के emotions को समझ के उसके ऊपर business बनाना, ये AI सीख चुका है। मुझे comments में बताना कि क्या तुम एक ऐसा future देखते हो जिसमें AI agents काम कर रहे हैं और humans relax कर रहे हैं?

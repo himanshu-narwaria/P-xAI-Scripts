@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:09,060
+"Tuesday night मैं इतने जोर से रोया कि मेरी बेटी उठ गयी", ये exact words थे इस mathematician के जो mathematics में Fields medalist हैं, जब इन्होंने सुना कि OpenAI ने 372 long-standing math problems solve कर दीं।
+
+2
+00:00:09,100 --> 00:00:12,160
+AI ने जो software के साथ किया, अब वो maths और physics के साथ कर रहा है।
+
+3
+00:00:12,200 --> 00:00:16,960
+And please मेरी बात सुनना, अगर तुम किसी subject को deeply पढ़ने का सोच रहे हो या पढ़ रहे हो, ये time बहुत important है।
+
+4
+00:00:17,000 --> 00:00:23,960
+The biggest question right now is अगर AI research-level maths और दूसरे subjects में breakthrough कर रहा है, तो मैं क्यों अपनी life waste करूँ किसी subject को deeply समझने में?
+
+5
+00:00:24,000 --> 00:00:26,160
+But अगर मैं तुम्हें कहूँ कि तुम question ही गलत पूछ रहे हो तो?
+
+6
+00:00:26,200 --> 00:00:29,860
+I think this is the best time to get into a field जिसमें तुम्हारी genuine curiosity है।
+
+7
+00:00:29,900 --> 00:00:30,760
+एक example से समझाता हूँ।
+
+8
+00:00:30,800 --> 00:00:35,160
+Computers जब दो बड़े numbers को multiply करते हैं ना, तो उन्हें extremely efficient algorithms चाहिए होते हैं।
+
+9
+00:00:35,200 --> 00:00:38,460
+और mathematicians decades से इस algorithm को faster बनाने की कोशिश कर रहे हैं।
+
+10
+00:00:38,500 --> 00:00:44,260
+In fact, 2021 में researchers ने एक ऐसा algorithm develop किया जो multiplication को n log n time में कर सकता था।
+
+11
+00:00:44,300 --> 00:00:50,060
+फिर OpenAI आता है और कहता है कि जिस limit को तुम limit समझ रहे थे, वो limit थी ही नहीं, इसमें थोड़ी और improvement की जा सकती है।
+
+12
+00:00:50,100 --> 00:00:56,360
+But the interesting part is, जो solution AI ने दिया था, उस solution को लेके human researchers ने AI की help से उसको और improve कर दिया।
+
+13
+00:00:56,400 --> 00:01:01,460
+And this is exactly my point कि AI ने एक ऐसा door खोला जिस door के बारे में human पहले सोच ही नहीं पा रहा था।
+
+14
+00:01:01,500 --> 00:01:05,060
+एक बार human उस door में घुस गया, तो अब उसको और possibilities दिखने लग गयीं।
+
+15
+00:01:05,100 --> 00:01:06,760
+I hope तुम समझ रहे हो मैं क्या बोलना चाहता हूँ।
+
+16
+00:01:06,800 --> 00:01:09,760
+ये change इतना uncomfortable है कि हम समझ ही नहीं पा रहे कि हम छोटा सोच रहे हैं।
+
+17
+00:01:09,800 --> 00:01:16,160
+But maybe जो मैं बोल रहा हूँ वो आज तुम्हें समझ नहीं आएगा, but इसको मैंने और deeply समझाने की कोशिश करी है इस long video में कि ये सब exactly जा कहाँ रहा है।
+
+18
+00:01:16,200 --> 00:01:21,160
+But एक बात clear कर देता हूँ कि the traditional way of studying, researching और career is drastically changing।
+
+19
+00:01:21,200 --> 00:01:23,760
+और ये तुम्हारे और मेरे love या hate करने से बदल नहीं जाएगा।
+
+20
+00:01:23,800 --> 00:01:28,160
+But I personally think कि this is the best time to learn about something जिसके लिए तुम हमेशा से curious थे।
+
+21
+00:01:28,200 --> 00:01:30,000
+Video का link तुम्हें मेरे bio में मिल जाएगा।
